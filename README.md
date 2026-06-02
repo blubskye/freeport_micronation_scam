@@ -1,7 +1,7 @@
 # Understanding the "Freeport" Claim
 
 ### Why the promise of legal immunity is false — and why it matters
-
+Freeport is claimed to be ran by Taz Riot aka Joel Hayden
 ---
 
 This report was put together out of love and concern by a member of your family. It is not an attack on you or on anyone you have come to trust. Its only purpose is to lay out, clearly and with sources, what the law actually says about declaring a "micronation" or claiming personal immunity from government authority. The short version is this: **no such immunity exists**, and acting as though it does can put a person in real legal and financial danger. Please read it through.
