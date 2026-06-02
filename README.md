@@ -18,7 +18,7 @@ The Freeport project is described in that same community as having been formed i
 
 The belief that membership makes a person "immune from government authority and laws" is the defining feature of what is known as the **sovereign citizen** ideology. The FBI describes adherents as people "who claim to have special knowledge or heritage that renders them immune from government authority and laws" (FBI Domestic Terrorism Reference Guide: Sovereign Citizen Violent Extremism, September 2023). The FBI is equally clear about what follows from that belief in practice: members "avoid paying taxes; fabricate their own invalid license plates, driver's licenses or currency; engage in frivolous or harassing legal actions; and refuse to respond to court orders" (Municipal Association, summarizing FBI documents, 2019).
 
-**No court in the United States has ever upheld this theory. Not once.** Declaring yourself sovereign, joining a micronation, filing special paperwork, or carrying homemade identification does not change your legal status in any way. You remain a citizen subject to every tax, traffic, criminal, and civil law that applies to everyone else.
+**No court in the United States has ever upheld this theory. Not once.** Declaring yourself sovereign, joining a micronation, filing special paperwork, or carrying homemade identification does not change your legal status in any way. **You remain a citizen subject to every tax, traffic, criminal, and civil law that applies to everyone else**.
 
 ## 4. People who believed this went to prison
 
